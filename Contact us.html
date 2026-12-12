@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-page</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+    body{
+        background-color: azure;
+    }
+    nav{
+        background-color:pink;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:15px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: blue;
+        color:black;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .contact{
+        background-color: white;
+        padding:30px;
+        text-align: center;
+    }
+    .contact h2{
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+    .contact p{
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    form{
+        background-color:white;
+        padding:30px;
+        width:600px;
+        margin: auto;
+        border-radius: 15px;
+    }
+    .container{
+        margin-bottom: 10px;
+        
+    }
+    .container label{
+        font-size: 15px;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+    }
+    .container input,
+    .container textarea{
+        width:100%;
+        padding:10px 5px;
+        border-radius: 10px;
+        border: 1px solid black;
+        margin-bottom: 10px;
+    }
+    button{
+        background-color: blue;
+        width:100%;
+        border-radius: 10px;
+        padding:10px;
+        border: 1px solid black;
+    }
+    button:hover{
+        background-color: red;
+    }
+    footer{
+        padding:40px 20px;
+        background-color: sienna;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: black;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            Glow Beauty 
+        </div>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Contact us.html">Contact us</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+    </nav>
+    <section class="contact">
+        <h2>Contact Form</h2>
+        <p>We would love to hear from you!</p>
+    </section>
+        <form action="#">
+            <div class="container">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your Name">
+                <label for="Email">Email:</label>
+                <input type="text" id="email" placeholder="Enter your Email">
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" placeholder="Tell us about your order.."></textarea>
+                <button type="submit">Send Message</button>
+            </div>
+        </form>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:Glow Beauty@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Glow Beauty shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

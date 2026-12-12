@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-page</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+    body{
+        background-color: azure;
+    }
+    nav{
+        background-color:pink;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:15px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: blue;
+        color:black;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .login-container{
+        background-color: lavender;
+        padding:50px;
+    }
+    .login-container h2{
+        text-align: center;
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+    .login-container p{
+        text-align: center;
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    form{
+        background-color: chocolate;
+        padding:20px;
+        width:600px;
+        margin: auto;
+        border-radius: 15px;
+    }
+    .input-group{
+        margin-bottom: 10px;
+    }
+    .input-group label{
+        font-size: 15px;
+        display: block;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+    .input-group input{
+        width: 100%;
+        padding:15px 10px;
+        border-radius: 10px;
+        border: 1px solid black;
+    }
+    .option{
+        
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+    .option a{
+        text-decoration: none;
+        color: aquamarine;
+        
+    }
+    .option a:hover{
+        text-decoration: underline;
+    }
+    button{
+        width:100%;
+        padding: 13px;
+        border-radius: 10px;
+        border: none;
+        font-weight: bold;
+        font-size: 15px;
+        background-color: blue;
+    }
+    button:hover{
+        background-color: red;
+    }
+    footer{
+        padding:40px 20px;
+        background-color: sienna;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: black;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            Glow Beauty 
+        </div>
+            <ul>
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Contact us.html">Contact us</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+    </nav>
+    <section class="login-container">
+        <h2>Welcome to Login page</h2>
+        <p>Please login to your account</p>
+        <form action="#">
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="text" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+            <div class="option">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember Me</label>
+                <a href="#">Forget Password</a>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:Glow Beauty@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Glow Beauty shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

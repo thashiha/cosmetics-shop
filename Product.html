@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-page</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+    body{
+        background-color: azure;
+    }
+    nav{
+        background-color:pink;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:15px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: blue;
+        color:black;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .product-section{
+        background-color: grey;
+        text-align: center;
+        padding:50px 30px;
+    }
+    .product-section h2{
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+    .product-container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap:20px;
+    }
+    .product-card{
+        background-color: aliceblue;
+        padding:20px;
+        border-radius: 10px;
+        box-shadow:0 5px 10px red;
+        transition: 0.3s;
+    }
+    .product-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 5px 10px green;
+    }
+    .product-card img{
+        width:100%;
+    }
+    footer{
+        padding:40px 20px;
+        background-color: sienna;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: black;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            Glow Beauty 
+        </div>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Contact us.html">Contact us</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+    </nav>
+    <section class="product-section">
+        <h2>Our Products</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <img src="https://d1ebdenobygu5e.cloudfront.net/media/catalog/product/gallery/resized/300/v/i/vitamin_c_face_serum.jpg" alt="Face Serum">
+                <h3>Face Serum</h3>
+                <p>Brightens skin and gives a natural glow</p>
+                <h4>₹500</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk4b65YJd2czn0ZvtM2kAWtXCOiAOU7PGAhViMo8C5Rw&s" alt="Face Cream">
+                <h3>Face Cream</h3>
+                <p>Keeps your skin soft and moisturized</p>
+                <h4>₹400</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://rukmini1.flixcart.com/image/300/300/xif0q/foundation/f/w/x/30-liquid-foundation-hd-full-coverage-waterproof-face-makeup-original-imahp8z7cfxz3gzt.jpeg" alt="Liquid Foundation">
+                <h3>Liquid Foundation</h3>
+                <p>Provide smooth and flawless coverage</p>
+                <h4>₹600</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://rukmini1.flixcart.com/image/300/300/xif0q/eye-shadow/i/c/z/15-small-eyeshadow-palette-eye-shadow-plate-eye-shades-palette-original-imahpy9mgjumkxgg.jpeg" alt="Eyeshadow palette">
+                <h3>Eyeshadow palette</h3>
+                <p>Creates stunning looks and beautiful shades</p>
+                <h4>₹700</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSak05lXin3QezwO0Vx26F1O7-2Te8EKp5yKK15N200hQ&s" alt="Mascara">
+                <h3>Waterproof mascara</h3>
+                <p>Adds volume and definition to eyelashes</p>
+                <h4>₹350</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://kefamart.in/wp-content/uploads/2026/08/Screenshot-2026-08-21-163636-300x300.png" alt="Face wash">
+                <h3>Face wash</h3>
+                <p>Cleanses your skin and removes dirt</p>
+                <h4>₹200</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdUnd39NrZKHE87WOHyaUHXZPP079BWu98CXQEJNqNaQ&s" alt="Sunscreen">
+                <h3>Sunscreen</h3>
+                <p>Helps protect your skin from sun exposure</p>
+                <h4>₹450</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://usbeautybazaar.com/wp-content/uploads/2026/10/shopify-871877567375a5a6e0f7-300x300.jpg" alt="Face Cleaner">
+                <h3>Face Cleaner</h3>
+                <p>Gently removes dirt and impurities</p>
+                <h4>₹250</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://media6.ppl-media.com/tr:h-150,w-150,c-at_max,dpr-2/static/img/product/423017/insight-cosmetics-golden-halo-baked-highlighter-2-11-gm_2_display_1791526449_73d477d7.jpg" alt="Highlighter">
+                <h3>Highlighter</h3>
+                <p>Gives your face a radient glow</p>
+                <h4>₹350</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://bepureorganic.com/wp-content/uploads/2026/09/almond-honey-scrub-Be-Pure-Organic--300x300.png" alt="Face Scrub">
+                <h3>Face Scrub</h3>
+                <p>Gently exfoliates and remove dead skin cells</p>
+                <h4>₹250</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwqDBuM34Vkp7H4mwGlk5t5pSZTbL8G2oG4p329MOZ7jmogZvclnH8hiw&s=10" alt="Toner">
+                <h3>Toner</h3>
+                <p>Refreshers and hydrates your skin</p>
+                <h4>₹300</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://rukmini1.flixcart.com/image/300/300/xif0q/compact/w/0/y/27-2-in-1-lightweight-compact-powder-natural-matte-beauty-finish-original-imahnsd9wnguuy8q.jpeg" alt="Compact Powder">
+                <h3>Compact Powder</h3>
+                <p>Provides a smooth matte finish</p>
+                <h4>₹400</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://acwapp.acw.ind.in/wp-content/uploads/2026/09/51nQ9br9TXL._SL1000_-300x300.webp" alt="Eyeliner">
+                <h3>Eyeliner</h3>
+                <p>Creates beautiful and defined eye looks</p>
+                <h4>₹200</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxheGIxj4PxiCHJUl22xZbprOiAP6TlbeGmxIerZiRlxnWidJe7alYF05H&s=10" alt="Face Mask">
+                <h3>Face Mask</h3>
+                <p>Helps cleanse and refresh your skin</p>
+                <h4>₹300</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://s3.ap-northeast-1.wasabisys.com/herbalkart2/ODg6yiTA-Sugar282-1-300x300.webp" alt="Blush on">
+                <h3>Blush</h3>
+                <p>Adds a beautiful rosy glow to your cheeks</p>
+                <h4>₹300</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://rukminim3.flixcart.com/image/300/300/xif0q/lipstick/l/v/f/4-2-glide-peptide-serum-lipstick-sugar-cosmetics-original-imahzvyrjgrhpnyf.jpeg" alt="Lipstick">
+                <h3>Lipstick</h3>
+                <p>Offers rich colour with a smooth finish</p>
+                <h4>₹300</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://somewang.com/wp-content/uploads/2024/06/2-11-300x300.jpg" alt="Lip Gloss">
+                <h3>Lip Gloss</h3>
+                <p>Gives your lips a glossy shine</p>
+                <h4>₹250</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://media6.ppl-media.com/tr:h-150,w-150,c-at_max,dpr-2/static/img/product/232843/beautiliss-professional-glitter-dust-makeup-brush-12-pcs-set-with-shimmer-storage-case_1_display_1765877920_d1e82a16.jpg" alt="Brush Set">
+                <h3>Makeup Brush Set</h3>
+                <p>Helps create a flawless makeup look</p>
+                <h4>₹500</h4>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:Glow Beauty@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Glow Beauty shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-page</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+    body{
+        background-color: azure;
+    }
+    nav{
+        background-color:pink;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:15px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: blue;
+        color:black;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .hero{
+        text-align: center;
+        padding:150px;
+    }
+    .hero h2{
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+    .hero p{
+        font-size:20px;
+        margin-bottom: 20px;
+        color:brown;
+    }
+    .hero-container{
+        width:15%;
+        margin-top: 40px;
+        padding:20px;
+        border-radius: 15px;
+        border: 1px solid black;
+        font-size: 20px;
+    }
+    .hero-container:hover{
+        background-color: blue;
+    }
+    .hero-column{
+        background-color: lightcyan;
+        text-align: center;
+        padding:50px;
+    }
+    .hero-column h2{
+        font-size: 25px;
+        margin-bottom: 15px;
+        
+    }
+    .hero-group{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap:20px;
+    }
+    .input-column{
+        background-color: aliceblue;
+        padding:20px;
+        border-radius: 10px;
+        box-shadow:0 5px 10px red;
+        transition: 0.3s;
+    }
+    .input-column:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 5px 10px green;
+    }
+    .input-column img{
+        width:70%;
+    }
+    footer{
+        padding:40px 20px;
+        background-color: sienna;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: black;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            Glow Beauty 
+        </div>
+            <ul>
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Contact us.html">Contact us</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+    </nav>
+    <section class="hero">
+        <h2>Discover your Natural Beauty</h2>
+        <p>Enhance your beauty with our premium skincare and cosmetic collections.</p>
+        <button class="hero-container">Shop Now</button>
+    </section>
+    <div class="hero-column">
+        <h2>Best Sellers</h2>
+        <div class="hero-group">
+            <div class="input-column">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk4b65YJd2czn0ZvtM2kAWtXCOiAOU7PGAhViMo8C5Rw&s" alt="Face Cream">
+                <h3>Face Cream</h3>
+                <p>Keeps your skin soft and moisturized</p>
+                <h4>₹400</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="input-column">
+                <img src="https://kefamart.in/wp-content/uploads/2026/08/Screenshot-2026-08-21-163636-300x300.png" alt="Face Wash">
+                <h3>Face Wash</h3>
+                <p>Cleanses your skin and removes dirt</p>
+                <h4>₹200</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="input-column">
+                <img src="https://bepureorganic.com/wp-content/uploads/2026/09/almond-honey-scrub-Be-Pure-Organic--300x300.png" alt="Face Scrub">
+                <h3>Face Scrub</h3>
+                <p>Gently exfoliates and remove dead skin cells</p>
+                <h4>₹250</h4>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:Glow Beauty@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Glow Beauty shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
