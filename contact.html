@@ -41,46 +41,53 @@
         padding:10px;
         border-radius: 10px;
     }
-    .about{
-        background-color:powderblue;
+    .contact{
+        background-color: white;
+        padding:30px;
         text-align: center;
-        padding:160px;
     }
-    .about-content h2{
+    .contact h2{
         font-size: 28px;
         margin-bottom: 20px;
     }
-    .about-content p{
-        font-size: 20px;
-        color: brown;
-        margin-bottom: 20px;
-    }
-    .about-container{
-        text-align: center;
-        padding:50px;
-    }
-    .about-container h2{
-        font-size: 20px;
+    .contact p{
+        font-size: 22px;
         margin-bottom: 15px;
     }
-    .about-column{
-        display:grid;
-        grid-template-columns: repeat(3,1fr);
-        gap:20px;
-    }
-    .input-column{
-        background-color: cadetblue;
+    form{
+        background-color:white;
         padding:30px;
-        border-radius: 10px;
-        box-shadow: 0 5px 10px green;
-        transition: 0.3s;
+        width:600px;
+        margin: auto;
+        border-radius: 15px;
     }
-    .input-column h3{
+    .container{
+        margin-bottom: 10px;
+        
+    }
+    .container label{
+        font-size: 15px;
+        font-weight: bold;
+        display: block;
         margin-bottom: 10px;
     }
-    .input-column:hover{
-        transform: translateY(-5px);
-        box-shadow: 0 5px 10px red;
+    .container input,
+    .container textarea{
+        width:100%;
+        padding:10px 5px;
+        border-radius: 10px;
+        border: 1px solid black;
+        margin-bottom: 10px;
+    }
+    button{
+        background-color: blue;
+        width:100%;
+        border-radius: 10px;
+        padding:10px;
+        border: 1px solid black;
+    }
+    button:hover{
+        background-color: red;
     }
     footer{
         padding:40px 20px;
@@ -123,37 +130,30 @@
             Glow Beauty 
         </div>
             <ul>
-                <li><a href="Home.html">Home</a></li>
-                <li><a href="Product.html">Product</a></li>
-                <li><a href="About us.html">About us</a></li>
-                <li><a href="Contact us.html">Contact us</a></li>
-                <li><a href="Cart.html">Cart</a></li>
-                <li><a href="Login.html">Login</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
             </ul>
     </nav>
-    <section class="about">
-        <div class="about-content">
-            <h2>About Glow Beauty</h2>
-            <p>Welcome to Glow Beauty, Your destination for premium beauty and cosmetic products. We believe every person deserves to feel confident and beautiful. Our collection includes skincare, makeup and beauty essentials designed to make you glow every day.</p>
-        </div>
+    <section class="contact">
+        <h2>Contact Form</h2>
+        <p>We would love to hear from you!</p>
     </section>
-    <div class="about-container">
-        <h2>Our Values</h2>
-        <div class="about-column">
-            <div class="input-column">
-                <h3>Our Story</h3>
-                <p>Glow Beauty offers a wide range of skincare, Cosmetics, Makeup products and beauty accessories to meet your everyday needs.</p>
+        <form action="#">
+            <div class="container">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your Name">
+                <label for="Email">Email:</label>
+                <input type="text" id="email" placeholder="Enter your Email">
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" placeholder="Tell us about your order.."></textarea>
+                <button type="submit">Send Message</button>
             </div>
-            <div class="input-column">
-                <h3>Our Mission</h3>
-                <p>To provide quality beauty products at affordable prices and make every shopping experience special.</p>
-            </div>
-            <div class="input-column">
-                <h3>Our Promise</h3>
-                <p>Your beauty and happiness are our priority. Glow Every day with Glow Beauty!</p>
-            </div>
-        </div>
-    </div>
+        </form>
+    
     <footer>
         <div class="footer-container">
             <div class="footer-column">
